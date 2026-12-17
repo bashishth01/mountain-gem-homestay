@@ -1,0 +1,5 @@
+{
+  "name": "mountain-gem-homestay",
+  "private": true,
+  "dependencies": { "nodemailer": "^7.0.0" }
+}
